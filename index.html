@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- The download page. Edit this file, then run `uv run scripts/website.py`: it copies it to site/. The two Mac links
+     always give the newest version (scripts/publish-release.sh keeps those file names). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oceros: a simple, private PDF app</title>
+<meta name="description" content="Read, fill in, sign, combine and black out PDFs on your own computer. Free, with no account and no ads.">
+<meta property="og:title" content="Oceros: a simple, private PDF app">
+<meta property="og:description" content="Read, fill in, sign, combine and black out PDFs on your own computer. Free, with no account and no ads.">
+<meta property="og:image" content="https://jbiz25.github.io/oceros/sign.jpg">
+<meta property="og:url" content="https://jbiz25.github.io/oceros/">
+<link rel="icon" href="icon.png">
+<style>
+:root { color-scheme: light dark; --text: #1d2026; --soft: #565d6b; --line: #dfe3ea; --back: #f7f8fb; --card: #fff; --blue: #0b5fd7; --link: #0b5fd7; }
+@media (prefers-color-scheme: dark) { :root { --text: #e8eaee; --soft: #a8b0bd; --line: #333842; --back: #14161a; --card: #1c1f25; --link: #8ab4ff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--back); color: var(--text); font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
+main, footer { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--link); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 6px; }
+.top { padding: 3.5rem 0 2.5rem; max-width: 40rem; }
+.name { display: flex; align-items: center; gap: .75rem; font-size: 1.35rem; font-weight: 650; margin: 0 0 1.5rem; }
+.name img { width: 56px; height: 56px; }
+h1 { font-size: clamp(2rem, 5.5vw, 3.1rem); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 1rem; text-wrap: balance; }
+.lead { font-size: 1.15rem; color: var(--soft); margin: 0 0 1.75rem; }
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+.button { display: inline-block; background: #0b5fd7; color: #fff; font-weight: 600; text-decoration: none; padding: .8rem 1.5rem; border-radius: 12px; }
+.button:hover { background: #094fb4; }
+.small { color: var(--soft); font-size: .95rem; margin: 1rem 0 0; }
+img.shot { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+h2 { font-size: 1.6rem; line-height: 1.2; margin: 4rem 0 1.25rem; }
+.tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2.25rem 1.75rem; }
+.tools h3 { font-size: 1.1rem; margin: 1rem 0 .15rem; }
+.tools p { margin: 0; color: var(--soft); }
+.words { max-width: 42rem; }
+.tools + .words { margin-top: 2.5rem; }
+ol { padding-left: 1.4rem; }
+li { margin: .5rem 0; }
+footer { margin-top: 4rem; padding-top: 1.5rem; padding-bottom: 3rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+<section class="top">
+  <p class="name"><img src="icon.png" alt="">Oceros</p>
+  <h1>The PDF tools you actually use, in one simple app</h1>
+  <p class="lead">Read, fill in, sign, combine and black out PDFs on your own computer. Free, with no account and no ads.</p>
+  <div class="get">
+    <a class="button" href="https://github.com/jbiz25/pdf-app-releases/releases/latest/download/Oceros-Mac.dmg">Download for Mac</a>
+    <a href="https://github.com/jbiz25/pdf-app-releases/releases/latest/download/Oceros-Mac-Intel.dmg">Older Mac with an Intel chip</a>
+  </div>
+  <p class="small">Not sure which Mac you have? Open the Apple menu and choose About This Mac. If it says Intel, use the second link.</p>
+  <p class="small">Windows is coming soon to the Microsoft Store.</p>
+</section>
+<img class="shot" src="sign.jpg" width="1600" height="900" alt="Signing an agreement in Oceros: the signature sits on its line, ready to move or resize.">
+
+<h2>What it does</h2>
+<div class="tools">
+  <div><img class="shot" loading="lazy" src="combine.jpg" width="1200" height="600" alt="Four files listed in order, ready to be joined."><h3>Combine files</h3><p>Join PDFs and photos into one file, in the order you choose.</p></div>
+  <div><img class="shot" loading="lazy" src="pages.jpg" width="1200" height="600" alt="The pages of a file laid out side by side."><h3>Edit pages</h3><p>Reorder, turn, delete or add pages, or split a file into several.</p></div>
+  <div><img class="shot" loading="lazy" src="redact.jpg" width="1200" height="600" alt="Private words in an application covered in black."><h3>Black out private things</h3><p>What is under the black is removed from the saved copy, not just covered.</p></div>
+  <div><img class="shot" loading="lazy" src="start.jpg" width="1200" height="600" alt="The start screen, with one button to open a PDF and a search box."><h3>Find the right tool</h3><p>Type what you want to do, like “too big” or “sign”, and the app finds it.</p></div>
+</div>
+<p class="words">It also fills in forms, makes files smaller for email, prints, adds page numbers, highlights and notes, and locks a file with a password.</p>
+
+<h2>Your files stay yours</h2>
+<div class="words">
+  <p>Oceros works on your own computer and uploads nothing unless you click a button for it. Your original is never changed: every result is saved as a new copy.</p>
+  <p>The <a href="privacy.html">privacy policy</a> says exactly what the app sends, when, and what it keeps on your computer.</p>
+</div>
+
+<h2>Installing it on a Mac</h2>
+<div class="words">
+  <ol>
+    <li>Open the file you downloaded.</li>
+    <li>Drag Oceros onto the Applications folder.</li>
+    <li>Open Oceros from Applications. If your Mac asks about an app from the internet, click Open.</li>
+  </ol>
+  <p>This is an early version, so please tell us if something looks wrong. The Google Drive buttons (Get a link, Open in Google Docs and Open in Google Sheets) work only for a few invited testers for now.</p>
+</div>
+</main>
+<footer>
+  <p>Oceros is made by JEB APPS. <a href="privacy.html">Privacy policy</a> · <a href="mailto:jasonbabbel@gmail.com">Contact</a></p>
+</footer>
+</body>
+</html>
